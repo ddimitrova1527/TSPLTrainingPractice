@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Fix login issue",
+    "category": "Technical",
+    "priority": 2,
+    "status": "Submitted"
+  },
+  { "id": 2, "category": "Technical", "priority": 1, "status": "Resolved" },
+  {
+    "id": 3,
+    "title": "Wrong status",
+    "category": "Bug",
+    "priority": 2,
+    "status": "Done"
+  },
+  {
+    "id": "4",
+    "title": "Id is a string",
+    "category": "Bug",
+    "priority": 2,
+    "status": "Submitted"
+  },
+  {
+    "id": 5,
+    "title": "Priority is text",
+    "category": "Bug",
+    "priority": "high",
+    "status": "Submitted"
+  },
+  null
+]
