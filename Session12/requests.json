@@ -1,0 +1,6 @@
+[
+  { "id": 1, "title": "Fix login issue", "category": "Technical", "priority": 2, "status": "Submitted", "assignee": null },
+  { "id": 2, "title": "Fix logout issue", "category": "Technical", "priority": 1, "status": "Resolved", "assignee": "John Doe" },
+  { "id": 3, "title": "Update documentation", "category": "Documentation", "priority": 3, "status": "In Review" },
+  { "id": 4, "title": "Add new feature", "category": "Feature", "priority": 2, "status": "Submitted", "assignee": null }
+]

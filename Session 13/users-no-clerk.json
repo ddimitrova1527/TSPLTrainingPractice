@@ -1,0 +1,4 @@
+{
+  "Citizen": { "email": "citizen1@city.test", "role": "Citizen" },
+  "Supervisor": { "email": "supervisor1@city.test", "role": "Supervisor" }
+}
